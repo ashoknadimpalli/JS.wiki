@@ -36,7 +36,7 @@ var first_name = "Aryans"; // Underscore
 var FirstName = "Aryans";
 
 ```
-_**let**_ and _**const**_ keywords can be used when declaring variables. _**Let**_ is similar to the usage of the keyword variable as seen in the below example.
+_**let**_ and _**const**_ keywords can be used when declaring variables. _**Let**_ is similar to the usage of the keyword var as seen in the below example.
 
 ```
 
