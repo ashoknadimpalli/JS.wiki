@@ -67,7 +67,7 @@ The above program will result in an error as the name was assigned a value of "A
 
 Datatypes define the type of value that can be assigned to a variable. For eg z = 2 implies that z variable contains a numeric value. Similarly lastname = 'Aryans' implies that lastname contains a string value.
 
-_Primitive Datatype used in Javascript are as seen below_ : 
+**Primitive Datatype used in Javascript** : 
 
 **Numbers**: Integers , Floating point numbers for decimals.
 
